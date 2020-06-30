@@ -8,5 +8,3 @@
 
 ## ❔ Code questions
 * Feel free to reach out to a member of the [Default team](https://github.com/orgs/default-services/people) or email support@default.services with any questions about the code.
-
-- Default Services Team
