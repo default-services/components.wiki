@@ -13,7 +13,7 @@ If questions come up when following these steps, look to the other files availab
 1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`, this is for CSS modules.
 1. Create a story file for the component in `src/stories/`, similar to the other story files. 
 1. From here you can run `npm run start:storybook` to easily develop your component in a controlled environment. 
-1. Completed components should include completed stories, which help display components in-action and are used to help create examples in the documentation. 
+1. Completed components should also include completed Storybook stories, these help display components in-action and are also used to help create examples in the Default component documentation. 
 * **Don't forget to import and set `setClassName`** to allows the user to include their class names, while also keeping our CSS module class names. See other components for examples of how this works. 
 
 ## 🦟 Reporting bugs
