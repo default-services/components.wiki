@@ -10,10 +10,10 @@
 ## ⚙️ Building components 
 If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services. 
 1. Create a folder for the component in `src/components`, adding the component's `.js` and `.scss` file(s).
-1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`.
+1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`, this is for CSS modules.
 1. Create a story file for the component in `src/stories/`, similar to the other story files. 
 1. From here you can run `npm run start:storybook` (or with yarn) to easily develop your component in a controlled environment. 
-* **Don't forget to import and set `setClassName` as shown in other components, to allows the user to include their class names, while also keeping our CSS module class names. This can be very beneficial for the end-user.  
+* **Don't forget to import and set `setClassName` as shown in other components, to allows the user to include their class names, while also keeping our CSS module class names. See other components for examples of how this works. 
 
 ## 🦟 Reporting bugs
 1. **Ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/default-services/components/issues).
