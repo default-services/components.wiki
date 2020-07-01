@@ -6,6 +6,15 @@
 1. For more information on GitHub workflow basics, see: [How to Use the Github Workflow](https://youtu.be/8UguQzmswC4)
 * **Don't forget to update your tickets** 
 
+
+## ⚙️ Components 
+If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services. 
+1. Create a folder for the component in `src/components`, adding the component's `.js` and `.scss` file(s).
+1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`.
+1. Create a story file for the component in `src/stories/`, similar to the other story files. 
+1. From here you can run `npm run start:storybook` (or with yarn) to easily develop your component in a controlled environment. 
+* **Don't forget to import and set `setClassName` as shown in other components, to allows the user to include their class names, while also keeping our CSS module class names. This can be very beneficial for the end-user.  
+
 ## 🦟 Reporting bugs
 1. **Ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/default-services/components/issues).
 1. If you're unable to find an open issue addressing the problem, [open a new one](https://github.com/default-services/components/issues/new). Be sure to include a **title and clear description**, as much relevant information as possible, and a **code sample** or an **executable test case** demonstrating the expected behavior that is not occurring.
