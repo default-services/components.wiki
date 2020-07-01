@@ -7,7 +7,7 @@
 * **Don't forget to update your tickets** 
 
 
-## ⚙️ Components 
+## ⚙️ Building components 
 If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services. 
 1. Create a folder for the component in `src/components`, adding the component's `.js` and `.scss` file(s).
 1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`.
