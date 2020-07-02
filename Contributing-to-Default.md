@@ -8,7 +8,8 @@
 
 
 ## ⚙️ Developing components 
-If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services. 
+If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services.<br><br>
+**Important notice:**<br>Currently, we cannot use [React hooks](https://reactjs.org/docs/hooks-intro.html) when creating components, as they create an `invalid hook call` warning when used with create-react-library, which is used by the Default component library. [We are working](https://github.com/default-services/components/issues/10) to resolve this issue.
 1. Create a folder for the component in `src/components`, adding the component's `.js` and `.scss` file(s).
 1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`, this is for CSS modules.
 1. Create a story file for the component in `src/stories/`, similar to the other story files. 
