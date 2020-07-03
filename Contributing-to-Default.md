@@ -22,5 +22,8 @@ If questions come up when following these steps, look to the other files availab
 1. **Ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/default-services/components/issues).
 1. If you're unable to find an open issue addressing the problem, [open a new one](https://github.com/default-services/components/issues/new). Be sure to include a **title and clear description**, as much relevant information as possible, and a **code sample** or an **executable test case** demonstrating the expected behavior that is not occurring.
 
+## 📢 Membership status
+By default, GitHub sets your organization membership status to `private`. If you want people to know that your a member of the Default Services organization, you will need to [publicize your membership](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/publicizing-or-hiding-organization-membership).
+
 ## ❔ Questions
 * Reach out to a member of the [Default team](https://github.com/orgs/default-services/people) or email support@default.services with any questions.
