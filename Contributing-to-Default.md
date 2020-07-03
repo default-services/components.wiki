@@ -12,8 +12,10 @@ If questions come up when following these steps, look to the other files availab
 1. Create a folder for the component in `src/components`, adding the component's `.js` and `.scss` file(s).
 1. Import the component's `.scss` file in `src/assets/scss/styles.module.scss`, this is for CSS modules.
 1. Create a story file for the component in `src/stories/`, similar to the other story files. 
-1. From here you can run `npm run start:storybook` in terminal to easily develop your component in a controlled environment. 
-1. Completed components should also include completed Storybook stories, these help display components in-action and are also used to help create examples in the Default component documentation. 
+1. From here you can run `yarn run start:storybook` in terminal to easily develop your component in a controlled environment.
+1. Once complete, run `yarn run build` in the terminal to build the project and Storybook.  
+* Be sure to test your component in another React app. This can be done installing the Default component library in that app, then copying your dev build's `dist` file (created from build in the last step) over the `<other react app>/node_modules/@default-services/components/dist` folder, and then starting that app.
+* Completed components should also include completed Storybook stories, these help display components in-action and are also used to help create examples in the Default component documentation. 
 * **Don't forget to import and set `setClassName`** to allows the user to include their class names, while also keeping our CSS module class names. See other components for examples of how this works. 
 
 ## 🦟 Reporting bugs
