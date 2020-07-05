@@ -1,11 +1,11 @@
 ## 🛠️ Making updates
 1. Find an [issue](https://github.com/default-services/components/issues) you want to fix, assign it to yourself.
-1. Fork the [Default Component repo](https://github.com/default-services/components), and make your changes.
-1. Once your changes are done, open a new GitHub pull request.
+1. Fork the [Default Component repo](https://github.com/default-services/components). 
+1. Create a branch for the feature, hotfix, or bug you're working on (e.g., feature-feature-name).
+1. Make your changes and open a new pull request in GitHub.
 1. Ensure your PR description clearly describes the problem, your solution, and is linked to the issue it resolves.
 1. For more information on GitHub workflow basics, see: [How to Use the Github Workflow](https://youtu.be/8UguQzmswC4)
 * **Don't forget to update your tickets** 
-
 
 ## ⚙️ Developing components 
 If questions come up when following these steps, look to the other files available in these directories as examples, or email support@default.services.
